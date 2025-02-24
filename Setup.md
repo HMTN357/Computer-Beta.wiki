@@ -5,7 +5,3 @@
 > `sudo nano .bashrc`
 3. scroll down to the bottom and type
 > `alias <anything>='<python/python3> ~/Computer-Beta/debproject/Computertest.py'`
-Now that you've got the command, lets do the music.
-1. Open the debproject folder and take all music out.
-2. put the music into /home/<your username>
-3. Enjoy!

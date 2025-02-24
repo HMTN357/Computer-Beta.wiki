@@ -5,3 +5,4 @@
 > `sudo nano .bashrc`
 3. scroll down to the bottom and type
 > `alias <anything>='<python/python3> ~/Computer-Beta/debproject/Computertest.py'`
+4. Put all music in the /home/<Your name> folder. ALERT: THIS DOES NOT WORK IN VISUAL STUDIO CODE, TO DO SO IN VISUAL STUDIO CODE, MOVE ALL MUSIC FILES IN DEBPROJECT THAT YOU REMOVED BACK TO DEBPROJECT.
